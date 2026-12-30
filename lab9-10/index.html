@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 9 & 10 - Lighting and Color Management</title>
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        .label {
+            position: absolute;
+            top: 15px;
+            color: white;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            border-radius: 5px;
+            pointer-events: none;
+        }
+
+        #leftLabel {
+            left: 15px;
+        }
+
+        #rightLabel {
+            left: 51%;
+        }
+    </style>
+</head>
+<body>
+    <div id="leftLabel" class="label">sRGB Color Space</div>
+    <div id="rightLabel" class="label">Linear sRGB Color Space</div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
